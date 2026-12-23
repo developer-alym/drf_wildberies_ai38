@@ -1,0 +1,31 @@
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit">Update</button>
+</form>
+
+<button><a href="{% url 'product_detail' product.pk  %}">Back</a></button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
